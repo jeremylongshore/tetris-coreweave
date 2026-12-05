@@ -123,9 +123,9 @@ Expected: a frozen policy identity and three fresh final seeds. Jeremy plays all
 
 Preserve the run directory through the confirmed durable storage path, then explicitly stop the compute allocation. Stopping Python alone may leave the allocation running.
 
-## CodeRabbit and repository policy
+## Repository policy
 
-This repository is public. Automatic CodeRabbit reviews and replies are disabled in [`.coderabbit.yaml`](.coderabbit.yaml). Do not enable them, add a CodeRabbit workflow, or change repository visibility. Jeremy's account-level CodeRabbit installation was already suspended when this repository was created; it was left suspended.
+This repository is public; do not change its visibility without owner authorization. Independent code review is mandatory, performed by approved coding agents and appropriate independent engineering specialists, with existing CI, security scanning, acceptance gates and merge controls intact. Do not add another third-party automated review service without explicit owner authorization.
 
 No GitHub Actions workflows are included. Checkpoints, run data, private local configuration, and environment directories are excluded from git.
 
