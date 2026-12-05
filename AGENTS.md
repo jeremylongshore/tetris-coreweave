@@ -29,7 +29,7 @@ Jeremy prefers execution through his terminal with Codex or Claude and Beads. Re
 ## Repository preferences
 
 - Repository: `jeremylongshore/tetris-coreweave`, **public**. Keep it public.
-- **CodeRabbit stays off.** Do not enable automatic reviews/replies, unsuspend the account installation, add the app or a workflow, or remove the disabling configuration.
+- Independent code review is mandatory, performed by approved coding agents and appropriate independent engineering specialists, with existing CI, security scanning, acceptance gates and merge controls intact. Do not add another third-party automated review service without explicit owner authorization.
 - Preserve upstream license notices. Verify licenses before introducing games, data, or redistributed tools.
 - Do not commit checkpoints, local databases' credentials, tokens, environment directories, or raw/private data. Source plus the Beads handoff belongs in git; runtime evidence uses the confirmed artifact workflow.
 - No force pushes, database resets, destructive cleanup, or changes to unrelated repository/app settings.

@@ -1,6 +1,6 @@
 # Terminal prompt: advance the next ready task
 
-Read `AGENTS.md`, `README.md`, `docs/BEADS.md`, and the current native Beads state in `jeremylongshore/tetris-coreweave`. Inspect the git working tree. Preserve existing work, public visibility, and the disabled CodeRabbit configuration.
+Read `AGENTS.md`, `README.md`, `docs/BEADS.md`, and the current native Beads state in `jeremylongshore/tetris-coreweave`. Inspect the git working tree. Preserve existing work and public visibility.
 
 Use the installed `bd` CLI to find the next ready leaf task. Read its full description, dependencies, acceptance criteria, evidence requirements, and stream gate. Use the real Beads ID from the imported map, not a guessed `TCF-*` ID. Claim it using the installed release's documented workflow, then work only that task and the directly necessary fixes.
 
